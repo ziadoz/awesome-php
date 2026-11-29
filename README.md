@@ -626,6 +626,7 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 * [Cron Expression](https://github.com/dragonmantank/cron-expression) - A library to calculate cron run dates.
 * [GetOpt](https://github.com/getopt-php/getopt-php) - A command line opt parser.
 * [GetOptionKit](https://github.com/c9s/GetOptionKit) - Another command line opt parser.
+* [Nitzer](https://github.com/nahkampf/nitzer) - TUI toolkit for PHP CLI, inspired by oldschool BBSes and DOS TUIs. Raw mode, ansi terminals and xterm-capable.
 * [PsySH](https://github.com/bobthecow/psysh) - Another PHP REPL.
 * [ShellWrap](https://github.com/MrRio/shellwrap) - A simple command line wrapper library.
 
