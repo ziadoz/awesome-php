@@ -693,6 +693,7 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 
 * [Brick Math](https://github.com/brick/math) - A library providing large number support: `BigInteger`, `BigDecimal` and `BigRational`.
 * [ByteUnits](https://github.com/gabrielelana/byte-units) - A library to parse, format and convert byte units in binary and metric systems.
+* [Cost Per Decade](https://github.com/scrapertweeter3-prog/php-cost-per-decade) - A library for annualizing purchase costs over expected lifespans with resale value and cheap-versus-durable break-even math.
 * [DecimalObject](https://github.com/php-collective/decimal-object) - A value object to handle decimals/floats easily and more precisely.
 * [IP](https://github.com/darsyn/ip) - An immutable value object for working with IPv4 and IPv6 addresses.
 * [PHP Conversion](https://github.com/cniska/php-conversion) - Another library for converting between units of measure.
