@@ -419,6 +419,7 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 * [PHP Metrics](https://github.com/phpmetrics/PhpMetrics) - A static metric library.
 * [PHPStan](https://github.com/phpstan/phpstan) - A PHP Static Analysis Tool.
 * [Psalm](https://github.com/vimeo/psalm) - A static analysis tool for finding errors in PHP applications.
+* [StructArmed](https://github.com/boundwize/structarmed) - Ultra-fast PHP architecture guards with presets and automatic fixes.
 
 ### Architectural
 *Libraries related to design patterns, programming approaches and ways to organize code.*
