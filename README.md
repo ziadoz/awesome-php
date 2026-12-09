@@ -770,6 +770,7 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 
 * [Aura.Intl](https://github.com/auraphp/Aura.Intl) - Provides internationalization (I18N) tools, specifically package-oriented per-locale message translation.
 * [CakePHP I18n](https://github.com/cakephp/i18n) - Message translation and localization for dates and numbers.
+* [Medel Translator](https://github.com/davidmedeel/medel-translator-sdk) - An offline, dependency-free deterministic translation engine for text, HTML, and attributes across 14 languages.
 
 ### Serverless
 *Libraries and tools to help build serverless web applications.*
