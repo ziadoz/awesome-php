@@ -160,6 +160,7 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 * [OpenMage](https://github.com/OpenMage/magento-lts) - Fork of EoL Magento 1 e-commerce platform.
 * [Pico CMS](https://picocms.org/) - A lightweight flat-file CMS.
 * [Silverstripe](https://www.silverstripe.org/) - A simple, flexible, and secure CMS.
+* [SLAED CMS](https://github.com/SLAED-CMS/SLAED) - A multilingual CMS with a built-in forum and private messaging.
 * [Statamic](https://statamic.com/) - A flat-file and Git-based CMS built on Laravel.
 * [Sulu](https://sulu.io/) - A user- and developer-friendly CMS built on the Symfony Framework.
 * [TYPO3](https://typo3.org) - An enterprise level CMS.
