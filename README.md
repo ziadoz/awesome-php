@@ -821,6 +821,7 @@ Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONT
 * [BotMan](https://github.com/botman/botman) - A framework agnostic PHP library to build cross-platform chatbots.
 * [ClassPreloader](https://github.com/ClassPreloader/ClassPreloader) - A library for optimizing autoloading.
 * [Ganesha](https://github.com/ackintosh/ganesha) - A PHP implementation of Circuit Breaker pattern.
+* [Graftcode](https://github.com/grft-dev/graftcode) - Cross-language runtime for calling public methods remotely or in-memory across .NET, JVM, Node.js, Python, PHP, and Ruby via generated strongly typed packages.
 * [Hprose-PHP](https://github.com/hprose/hprose-php) - A cross-language RPC.
 * [Laravel Serializable Closure](https://github.com/laravel/serializable-closure) - A library that allows Closures to be serialized.
 * [noCAPTCHA](https://github.com/ARCANEDEV/noCAPTCHA) - Helper for Google's noCAPTCHA (reCAPTCHA).
