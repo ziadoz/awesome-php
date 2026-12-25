@@ -908,6 +908,7 @@ Various resources, such as books, websites and articles, for improving your PHP 
 * [PHP FIG](https://www.php-fig.org/) - The PHP Framework Interoperability Group.
 * [PHP Package Development Standards](https://php-pds.com/) - Package development standards for PHP.
 * [PHP School](https://www.phpschool.io/) - Open Source Learning for PHP.
+* [PHP Support Dates](https://versiondude.net/support/php) - A table of PHP release lines with their latest patch, end-of-life date and days remaining.
 * [PHP The Right Way](https://phptherightway.com/) - A PHP best practice quick reference guide.
 * [PHP UG](https://php.ug) - A website to help people locate their nearest PHP user group (UG).
 * [PHP Watch](https://php.watch/) - PHP articles, news, upcoming changes, RFCs and more.
