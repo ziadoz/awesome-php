@@ -967,7 +967,7 @@ Various resources, such as books, websites and articles, for improving your PHP 
 ### PHP Reading
 *PHP-related reading materials.*
 
-* [php[architect]](https://www.phparch.com/magazine/) - A monthly magazine dedicated to PHP.
+* [php[architect]](https://www.phparch.com/magazines) - A monthly magazine dedicated to PHP.
 
 ### PHP Internals Reading
 *Reading materials related to the PHP internals or performance.*
